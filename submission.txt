@@ -1,0 +1,12 @@
+# Run script
+python main.py
+
+# Run unit test pada folder tests
+python -m pytest tests
+
+# Run test coverage pada folder tests
+coverage run -m pytest tests
+
+# Url Google Sheets:
+https://docs.google.com/spreadsheets/d/1uNWMiN1vQajpH2MpgWj4R2ly_QKefEcg/edit?usp=drive_link&ouid=106962865735252850415&rtpof=true&sd=true
+
