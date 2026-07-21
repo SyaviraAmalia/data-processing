@@ -79,7 +79,3 @@ coverage report
 
 Hasil akhir proses ETL disimpan pada `products.csv`. Data juga tersedia pada Google Sheets berikut:
 [Lihat Google Sheets](https://docs.google.com/spreadsheets/d/1uNWMiN1vQajpH2MpgWj4R2ly_QKefEcg/edit?usp=drive_link)
-
-## Lisensi
-
-Belum ditentukan.
